@@ -1,0 +1,6 @@
+@DZ_Microservices_HostAddress = http://localhost:5106
+
+GET {{DZ_Microservices_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

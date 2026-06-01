@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Infrastructure/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Project Path="OrderService/OrderService.csproj" />
+  <Project Path="Shared/Shared.csproj" />
+  <Project Path="UserService/UserService.csproj" />
+</Solution>

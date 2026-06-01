@@ -1,0 +1,14 @@
+@OrderService_HostAddress = http://localhost:5237
+
+GET {{OrderService_HostAddress}}/api/orders
+Accept: application/json
+
+###
+POST {{OrderService_HostAddress}}/api/orders
+Content-Type: application/json
+
+{
+  "UserId": "f195c9cf-486b-4933-8d44-56931bc33188",
+  "ProductName": "TestProduct",
+  "Amount": 112.22
+}
